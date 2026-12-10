@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title description">
+  <title id="title">Observatorium am Tag</title>
+  <desc id="description">Eine Sternwarte auf einem Hügel vor einem hellen Himmel.</desc>
+  <defs>
+    <linearGradient id="day-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#78c9ff"/>
+      <stop offset="1" stop-color="#e3f5ff"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#47755a"/>
+      <stop offset="1" stop-color="#233f35"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#day-sky)"/>
+  <circle cx="650" cy="92" r="48" fill="#ffd166"/>
+  <path d="M0 395 Q180 300 350 382 T800 350 V520 H0Z" fill="url(#hill)"/>
+  <rect x="265" y="310" width="270" height="118" rx="12" fill="#e9ecf2"/>
+  <path d="M285 310 A115 115 0 0 1 515 310Z" fill="#f7f8fb" stroke="#58607b" stroke-width="12"/>
+  <path d="M400 195V310" stroke="#58607b" stroke-width="10"/>
+  <path d="M400 222L485 175" stroke="#293149" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="493" cy="171" r="24" fill="#707995"/>
+  <rect x="360" y="349" width="80" height="79" rx="6" fill="#313955"/>
+  <path d="M170 432H630" stroke="#192a25" stroke-width="12" stroke-linecap="round" opacity=".5"/>
+</svg>
