@@ -1,17 +1,99 @@
 /* 1. Gestalte die gesamte Seite über den body. */
 
+body {
+    margin: 0;
+    padding: 64px 20px;
+    background-color: #182440;
+    font-family: Arial, sans-serif;
+    color: #182440;
+}
+
 
 /* 2. Gestalte den hellen Seitenbereich. */
+
+.page {
+    max-width: 956px;
+    margin: 0 auto;
+    padding: 56px;
+    background-color: #f7f3e9;
+    border: 6px solid #6bd5c5;
+}
 
 
 /* 3. Gestalte Einleitung, Überschriften und Texte. */
 
+.eyebrow {
+    margin: 0 0 10px;
+    color: #e83e4d;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+h1 {
+    margin: 0 0 20px;
+    font-size: 54px;
+}
+
+.lead {
+    max-width: 700px;
+    margin-bottom: 44px;
+    color: #485875;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+h2 {
+    margin: 16px 0;
+    font-size: 30px;
+}
+
+.card p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
 
 /* 4. Ordne die drei Karten mit Flexbox an. */
+
+.cards {
+    display: flex;
+    gap: 24px;
+}
 
 
 /* 5. Gestalte die Karten und ihre kleinen Tags. */
 
+.card {
+    flex: 1;
+    padding: 28px;
+    background-color: #ffffff;
+    border: 3px solid #182440;
+    border-radius: 17px;
+    box-shadow: 8px 8px 0 #6bd5c5;
+}
+
+.tag {
+    display: inline-block;
+    margin: 0;
+    padding: 9px 12px;
+    background-color: #ffc94f;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
 
 /* 6. Gestalte den Hinweis am Seitenende. */
 
+.note {
+    margin-top: 44px;
+    padding-top: 24px;
+    border-top: 2px solid #d8d1c2;
+    color: #485875;
+    font-weight: bold;
+    text-align: center;
+}
